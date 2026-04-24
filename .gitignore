@@ -1,0 +1,14 @@
+f1_cache/
+fi_score/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.model
+*.pkl
+.DS_Store
+Thumbs.db
